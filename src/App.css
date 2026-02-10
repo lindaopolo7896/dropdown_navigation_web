@@ -1,0 +1,333 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Epilogue", sans-serif;
+}
+
+.main {
+  padding: 2rem 4rem;
+}
+
+/* NavBar */
+.navbar,
+.navList,
+.left,
+.right,
+.logo,
+.navList li,
+.section-one,
+.partners,
+.side,
+.holder {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.left,
+.navList,
+.right {
+  gap: 3rem;
+}
+
+.side {
+  width: 100%;
+}
+
+.right {
+  display: flex;
+  justify-content: right;
+}
+.navList li {
+  list-style: none;
+  font-size: 16px;
+  color: hsl(0, 0%, 41%);
+  cursor: pointer;
+}
+
+.logoSide {
+  display: none;
+}
+
+.right button {
+  padding: 0.8rem 4rem;
+  font-size: 16px;
+  cursor: pointer;
+  background: transparent;
+  color: hsl(0, 0%, 41%);
+  font-weight: 500;
+}
+
+.login {
+  border: none;
+}
+
+.register {
+  border-radius: 10px;
+  border: 2px solid hsl(0, 0%, 41%);
+}
+
+.navList li:hover,
+.register:hover,
+.login:hover {
+  color: hsl(0, 0%, 8%);
+  transition: all 0.3s ease-in-out;
+}
+
+.register:hover {
+  border: 2px solid hsl(0, 0%, 8%);
+  transition: all 0.3s ease-in-out;
+}
+.close,
+.menu {
+  font-size: 35px;
+  color: hsl(0, 0%, 41%);
+  display: none;
+  cursor: pointer;
+}
+.section-one {
+  padding-left: 9rem;
+  padding-right: 9rem;
+  padding-top: 5rem;
+}
+
+.heroImg {
+  width: 35%;
+}
+
+.heroImg img {
+  width: 100%;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.header {
+  font-size: 4rem;
+  line-height: 10vh;
+}
+
+.tag {
+  font-size: 18px;
+  color: hsl(0, 0%, 41%);
+  font-weight: 500;
+  width: 60%;
+  line-height: 4vh;
+}
+
+.cta {
+  padding: 1rem;
+  width: 20%;
+  background-color: hsl(0, 0%, 8%);
+  color: white;
+  font-size: 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.cta:hover {
+  background-color: transparent;
+  color: hsl(0, 0%, 8%);
+  border: 2px solid hsl(0, 0%, 8%);
+}
+
+.partners {
+  width: 70%;
+}
+
+.features,
+.company {
+  background-color: white;
+  box-shadow: 0 2px 6px hsl(0, 0%, 41%);
+  position: absolute;
+  top: 6rem;
+  padding: 3rem 2rem;
+
+  border-radius: 15px;
+}
+
+.features {
+  left: 7rem;
+}
+
+.items {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.items li {
+  display: flex;
+  align-items: center;
+  justify-content: left;
+  gap: 12px;
+}
+
+.attribution {
+  display: flex;
+  gap: 5px;
+  align-items: end;
+  justify-content: center;
+  margin-top: 4rem;
+  font-size: 10px;
+}
+
+@media screen and (max-width: 1024px) {
+  .cta {
+    width: 40%;
+  }
+
+  .section-one {
+    padding-right: 0rem;
+  }
+
+  .heroImg {
+    width: 100%;
+  }
+
+  .partners {
+    gap: 15px;
+  }
+}
+
+@media screen and (max-width: 912px) {
+  .side,
+  .left,
+  .right,
+  .navList {
+    flex-direction: column;
+  }
+
+  .side {
+    position: fixed;
+    right: 0;
+    top: 0;
+    height: 100vh;
+    padding: 4rem 2rem;
+    width: 300px;
+    background-color: white;
+    box-shadow: 0 2px 6px hsl(0, 0%, 41%);
+    display: none;
+    justify-content: start;
+  }
+
+  .side.active {
+    display: flex;
+    gap: 2rem;
+  }
+
+  .logo {
+    display: none;
+  }
+
+  .logoSide,
+  .close,
+  .menu {
+    display: block;
+  }
+
+  .section-one {
+    flex-direction: column-reverse;
+    padding: 5rem 0;
+    gap: 2rem;
+  }
+
+  .main {
+    padding: 2rem 1rem;
+  }
+
+  .hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .headings {
+    display: flex;
+    gap: 14px;
+  }
+
+  .header {
+    font-size: 3rem;
+  }
+
+  .tag {
+    text-align: center;
+  }
+
+  .heroImg {
+    width: 70%;
+  }
+
+  .close {
+    position: absolute;
+    top: 2rem;
+    left: 2rem;
+  }
+
+  .cta {
+    width: 30%;
+  }
+
+  .features,
+  .company {
+    position: relative;
+    top: 0;
+    left: 0;
+    box-shadow: none;
+    padding: 1rem;
+    margin-top: 10px;
+    display: flex;
+  }
+
+  .items {
+    display: flex;
+    align-items: center;
+  }
+
+  .feature,
+  .comp {
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .header {
+    font-size: 2rem;
+  }
+
+  .tag {
+    width: 100%;
+  }
+
+  .heroImg,
+  .partners {
+    width: 100%;
+  }
+
+  .partners {
+    gap: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+
+  .partners img {
+    width: 20%;
+  }
+
+  .hero {
+    gap: 1rem;
+  }
+
+  .cta {
+    width: 50%;
+  }
+}
